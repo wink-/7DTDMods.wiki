@@ -22,3 +22,4 @@ https://community.7daystodie.com/forum/27-mods/
 * Iceburg's Repair kits and animals https://github.com/Iceburg71?tab=repositories
 * Warlock's mod for better RWG https://github.com/Warlockdaddy/ImprovedRWG
 * Scomar https://github.com/Scomar82
+* The legendary KHZ https://gitlab.com/karlgiesing/7d2d-a20-modlets
