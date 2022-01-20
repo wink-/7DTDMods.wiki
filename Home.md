@@ -8,7 +8,8 @@ https://community.7daystodie.com/forum/27-mods/
 # Links to other modders
 * Xyth - NPCMod https://github.com/7D2D/A20Mods
 * Darkness Falls author https://github.com/KhaineGB
-* Vanilla Project author https://github.com/JaxTeller718
+* Jax Vanilla Project author https://github.com/JaxTeller718
+* Robeloto https://github.com/Robeloto/7D2D_A20_Modlets
 * Vehicles and The Wasteland author https://gitlab.com/bdubyah/Mods---A20
 * War3zuk https://gitlab.com/war3zuk/War3zuk-Alpha-20-AIO-Mod-Launcher_2022
 * Zombie Creator https://gitlab.com/ganthegrey/gans-a20-modlets
