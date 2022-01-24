@@ -25,3 +25,4 @@ https://community.7daystodie.com/forum/27-mods/
 * Scomar https://github.com/Scomar82
 * The legendary KHZ https://gitlab.com/karlgiesing/7d2d-a20-modlets
 * Nibato Harmony mods https://github.com/Nibato/nibmods-7dtd
+* Sam's stuff https://github.com/saminal1/samsmods-a20
