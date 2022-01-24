@@ -26,3 +26,4 @@ https://community.7daystodie.com/forum/27-mods/
 * The legendary KHZ https://gitlab.com/karlgiesing/7d2d-a20-modlets
 * Nibato Harmony mods https://github.com/Nibato/nibmods-7dtd
 * Sam's stuff https://github.com/saminal1/samsmods-a20
+* W00kie N00kie Vanilla Mini overhaul https://github.com/w00kie-n00kie/TheWinchester
