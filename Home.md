@@ -24,3 +24,4 @@ https://community.7daystodie.com/forum/27-mods/
 * Warlock's mod for better RWG https://github.com/Warlockdaddy/ImprovedRWG
 * Scomar https://github.com/Scomar82
 * The legendary KHZ https://gitlab.com/karlgiesing/7d2d-a20-modlets
+* Nibato Harmony mods https://github.com/Nibato/nibmods-7dtd
